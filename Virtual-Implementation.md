@@ -11,6 +11,14 @@
 ![image](https://github.com/user-attachments/assets/32465973-4b64-4c8b-b3f4-783e9c4cd4b4)
 ## BOARD TO HOLD LEVELLER
 ![image](https://github.com/user-attachments/assets/d6c69361-4931-4b86-8777-37936993b24e)
+# 3D Modelling
+##  3D parts
+![image](https://github.com/user-attachments/assets/8130687b-a3e0-465c-a0bb-88a776153536)
+![image](https://github.com/user-attachments/assets/67ab66d4-92ef-4995-926b-518f4adea1d7)
+![image](https://github.com/user-attachments/assets/bead067a-4e91-4b89-8679-d3f07c76a27e)
+
+
+
 # Flow Chart
 ![Copy of Untitled Diagram drawio](https://github.com/user-attachments/assets/5c185771-1cdb-45cd-8e53-4bd62facf9bf)
 # Circuit Diagram
