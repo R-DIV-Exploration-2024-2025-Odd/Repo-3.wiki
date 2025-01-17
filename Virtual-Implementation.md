@@ -1,21 +1,19 @@
 # Sketches of All parts
 ## PLAIN BOARD
-![image](https://github.com/user-attachments/assets/11cefaeb-a24d-4c55-a92e-f95198a73bd3)
-##  BOARD TO HOLD THE MOTAR
-![image](https://github.com/user-attachments/assets/1b4268d9-9492-4968-af3a-e561d0633f77)
-## WHEEL
-![image](https://github.com/user-attachments/assets/be00d92a-8c2b-4e96-b344-0e159dd9d701)
-## ROD
-![image](https://github.com/user-attachments/assets/7d5f49ac-85c8-4277-9cfe-a671d36d0eac)
-## BLADE
-![image](https://github.com/user-attachments/assets/32465973-4b64-4c8b-b3f4-783e9c4cd4b4)
-## BOARD TO HOLD LEVELLER
-![image](https://github.com/user-attachments/assets/d6c69361-4931-4b86-8777-37936993b24e)
-# 3D Modelling
-##  3D parts
-![image](https://github.com/user-attachments/assets/8130687b-a3e0-465c-a0bb-88a776153536)
-![image](https://github.com/user-attachments/assets/67ab66d4-92ef-4995-926b-518f4adea1d7)
-![image](https://github.com/user-attachments/assets/bead067a-4e91-4b89-8679-d3f07c76a27e)
+![WhatsApp Image 2025-01-16 at 15 01 02_65758dd3](https://github.com/user-attachments/assets/2c2819eb-62ab-403b-91c2-26627a24d5c0)
+
+![WhatsApp Image 2025-01-16 at 15 01 02_402628cd](https://github.com/user-attachments/assets/cb279cc4-13aa-4c4a-a73a-fa6c1cdb9076)
+
+![WhatsApp Image 2024-12-30 at 22 10 14_f3c801a2](https://github.com/user-attachments/assets/56618ffc-1774-4121-a5d0-c2ea07a17325)
+![WhatsApp Image 2024-12-30 at 22 10 48_9e6b8e15](https://github.com/user-attachments/assets/653616ba-4102-4354-bd94-1baab13703e2)
+![WhatsApp Image 2024-12-30 at 22 11 03_d132ef4b](https://github.com/user-attachments/assets/8465ca85-68d0-462a-8905-b51f21f9be33)
+![WhatsApp Image 2024-12-26 at 11 58 36_4b6a5379](https://github.com/user-attachments/assets/decb35ad-2ca7-4fd9-a8b0-4c26329704cb)
+
+
+
+
+
+
 
 
 
