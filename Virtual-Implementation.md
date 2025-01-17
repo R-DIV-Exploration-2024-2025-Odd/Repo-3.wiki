@@ -9,7 +9,15 @@
 ![WhatsApp Image 2024-12-30 at 22 11 03_d132ef4b](https://github.com/user-attachments/assets/8465ca85-68d0-462a-8905-b51f21f9be33)
 ![WhatsApp Image 2024-12-26 at 11 58 36_4b6a5379](https://github.com/user-attachments/assets/decb35ad-2ca7-4fd9-a8b0-4c26329704cb)
 
+![Screenshot (105)](https://github.com/user-attachments/assets/4e9cb1cf-b0c8-4601-981e-99093cf6dfa4)
+![Screenshot (106)](https://github.com/user-attachments/assets/43d170d9-c6dc-43c2-b79b-530554906091)
 
+![Screenshot (107)](https://github.com/user-attachments/assets/452b00ac-482c-407e-aec6-f1ce5c9dd2ca)
+![Screenshot (108)](https://github.com/user-attachments/assets/7dcd950a-d04b-4717-a037-07b7fc4e4fa9)
+![Screenshot (109)](https://github.com/user-attachments/assets/5c748520-efd7-42ed-9dd2-db78cb549510)
+![Screenshot (110)](https://github.com/user-attachments/assets/1869ef43-f565-411f-9b4b-265750e8f447)
+![Screenshot (111)](https://github.com/user-attachments/assets/992b887b-462a-4157-831c-33b0779c9d71)
+![Screenshot (112)](https://github.com/user-attachments/assets/20af7756-47d7-4d56-b97f-af2e8bdb5b0a)
 
 
 
@@ -21,7 +29,7 @@
 # Flow Chart
 ![Copy of Untitled Diagram drawio](https://github.com/user-attachments/assets/5c185771-1cdb-45cd-8e53-4bd62facf9bf)
 # Circuit Diagram
-![image](https://github.com/user-attachments/assets/66ad97b3-f2a8-4532-91eb-20c0135d17e5)
+![WhatsApp Image 2025-01-16 at 18 29 31_d6927091](https://github.com/user-attachments/assets/5b8c2719-4814-497c-8dae-849c90149262)
 
 # Bill Of Materials
 <!DOCTYPE html>
